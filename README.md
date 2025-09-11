@@ -43,3 +43,7 @@ Partes de la URL:
 ## Notas
 - El constructor `URL(String)` está deprecated desde Java 20, pero se usa aquí por simplicidad.
 - El código está en `src/main/java/org/arsw/Main.java`.
+
+## Autor
+
+- Diego Cardenas
